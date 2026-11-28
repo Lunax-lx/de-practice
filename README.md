@@ -1,5 +1,7 @@
 # de-practice：订单数据管道与指标建模
 
+![数据血缘图](docs/lineage.png)
+
 一个可在本地一键复现的数据工程项目。原始 CSV 经过清洗写入 Postgres 的 staging 层，再由 dbt 建模生成面向业务的 mart 指标表，包含数据质量测试和文档血缘图。
 
 ## 技术栈
