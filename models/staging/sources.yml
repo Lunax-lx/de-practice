@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: staging          # 指向 Python 写入的那张表所在 schema
+    tables:
+      - name: orders_clean

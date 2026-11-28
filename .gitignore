@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+*.pyc
+output/
+.env
+target/
+logs/
+dbt_packages/
+.idea/
+*.iml
